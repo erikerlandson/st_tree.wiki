@@ -1,5 +1,14 @@
 "x01_hello_world.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x01_hello_world.cpp
+Demonstrate: simple tree declaration, "raw" (vector) child node storage model, basic iterator
+
 "x02_ordered_children.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x02_ordered_children.cpp
+Demonstrate: declaring and using "ordered" (multiset) child node storage model
+
 "x03_keyed_children.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x03_keyed_children.cpp
+Demonstrate: declaring and using "keyed" (map) child node storage model
+
 "x04_sort_children.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x04_sort_children.cpp
+Demonstrate: random access node iterators with raw storage model, using std::sort() on child nodes
+
 "x05_node_methods.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x05_node_methods.cpp
+Demonstrate: Some basic node methods:  ply(), depth(), is_root(), parent(), subtree_size()
