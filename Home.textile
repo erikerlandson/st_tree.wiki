@@ -4,3 +4,5 @@ The st_tree library implements an STL-style template container class for storing
 
 The st_tree repository is published under the Apache License, Version 2.0:
 [[http://www.apache.org/licenses/LICENSE-2.0]]
+
+[[the design of st_tree]]
