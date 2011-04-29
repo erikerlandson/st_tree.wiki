@@ -8,6 +8,8 @@ The st_tree container class was designed with several goals in mind:
 *Logarithmic Complexity*
 One consequence of ensuring logarithmic complexity is that some operations that might have been constant-time are logarithmic, for example ply(), however these tradeoffs allowed other operations to avoid requiring linear complexity.
 
+It is more precise to say that st_tree operations are O(D), where D is the depth of the node on which the operation is performed.  However, in any typical tree with a mean branching factor of > 1, D is logarithmic in the number of nodes, and so pragmatically operations are O(log(N)), where N is the tree size.
+
 *Separate Tree and Node Types*
 In principle, a tree class can be made purely recursive, where each 'node' is itself a tree type.  The st_tree template class involves two separate data types: a tree<> class and a node<> class.  This provided some design benefits:
 * More efficient use of allocators
