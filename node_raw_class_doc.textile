@@ -20,14 +20,26 @@ h2. tree&lt;Data, raw&lt;>, Alloc>::node_type
 <code>df_post_iterator</code> - iterates over subtree, depth-first postorder traversal
 <code>const_df_post_iterator</code>
 
+<code>tree_type& tree()</code> - return reference to the tree that the node is a member of.
+<code>const tree_type& tree() const</code>
 
-<code>bool operator==(const tree& rhs) const</code> - true if node is equal to (rhs).  Two nodes are equal if their data instances are equal, and if their child nodes are lexicographically equal (as defined by iterating begin() to end()).
-<code>bool operator!=(const tree& rhs) const</code>
+<code>size_type ply() const</code> - return the node's ply in the tree.  The ply of root node is 0.  The ply of the root's children is 1, etc.
 
-<code>bool operator<(const tree& rhs) const</code> - true if node is less than (rhs).  Node (a) is less than (b) if a.data() < b.data(), otherwise if the children of (a) are lexicographically less than children of (b) (iterating begin() to end()).
-<code>bool operator>(const tree& rhs) const</code>
-<code>bool operator<=(const tree& rhs) const</code>
-<code>bool operator>=(const tree& rhs) const</code>
+<code>size_type depth() const</code> - the depth of the node's subtree
+<code>size_type subtree_size()</code> - the number of nodes in the node's subtree
+<code>bool is_root() const</code> - true if the node has no parent
+<code>node_type& parent()</code> - return reference to node's parent (throw parent_exception if no parent)
+<code>const node_type& parent() const</code>
+<code></code>
+<code></code>
+
+<code>bool operator==(const node_type& rhs) const</code> - true if node is equal to (rhs).  Two nodes are equal if their data instances are equal, and if their child nodes are lexicographically equal (as defined by iterating begin() to end()).
+<code>bool operator!=(const node_type& rhs) const</code>
+
+<code>bool operator<(const node_type& rhs) const</code> - true if node is less than (rhs).  Node (a) is less than (b) if a.data() < b.data(), otherwise if the children of (a) are lexicographically less than children of (b) (iterating begin() to end()).
+<code>bool operator>(const node_type& rhs) const</code>
+<code>bool operator<=(const node_type& rhs) const</code>
+<code>bool operator>=(const node_type& rhs) const</code>
 
 <code>iterator begin()</code> - iteration over child nodes (random access)
 <code>const_iterator begin() const</code>
