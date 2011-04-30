@@ -1,0 +1,50 @@
+h2. tree&lt;Data, raw&lt;>, Alloc>::node_type 
+
+<code>node_type</code> - data type of nodes contained by the node.  This is a recursive definition, as a node is a container for child nodes of same type.
+
+<code>value_type</code> - data type contained by the node container class.  The value type of a node is its node_type.
+<code>pointer</code> - pointer to value_type
+<code>reference</code> - reference to value_type
+<code>const_pointer</code> - pointer to constant value_type
+<code>const_reference</code> -  reference to constant value_type
+<code>size_type</code> - represents size (unsigned) values
+<code>difference_type</code> - represents difference (signed) values
+
+<code>iterator</code> - iterates over child nodes (random access)
+<code>const_iterator</code>
+
+<code>bf_iterator</code> - iterates over subtree starting at this node as root, breadth first traversal
+<code>const_bf_iterator</code>
+<code>df_pre_iterator</code> - iterates over subtree, depth-first preorder traversal
+<code>const_df_pre_iterator</code>
+<code>df_post_iterator</code> - iterates over subtree, depth-first postorder traversal
+<code>const_df_post_iterator</code>
+
+
+<code>bool operator==(const tree& rhs) const</code> - true if node is equal to (rhs).  Two nodes are equal if their data instances are equal, and if their child nodes are lexicographically equal (as defined by iterating begin() to end()).
+<code>bool operator!=(const tree& rhs) const</code>
+
+<code>bool operator<(const tree& rhs) const</code> - true if node is less than (rhs).  Node (a) is less than (b) if a.data() < b.data(), otherwise if the children of (a) are lexicographically less than children of (b) (iterating begin() to end()).
+<code>bool operator>(const tree& rhs) const</code>
+<code>bool operator<=(const tree& rhs) const</code>
+<code>bool operator>=(const tree& rhs) const</code>
+
+<code>iterator begin()</code> - iteration over child nodes (random access)
+<code>const_iterator begin() const</code>
+<code>iterator end()</code>
+<code>const_iterator end() const</code>
+
+<code>bf_iterator bf_begin()</code> - iteration over nodes of subtree: breadth first traversal
+<code>const_bf_iterator bf_begin() const</code>
+<code>bf_iterator bf_end()</code>
+<code>const_bf_iterator bf_end() const</code>
+
+<code>df_pre_iterator df_pre_begin()</code> - iteration over nodes of subtree: depth first pre order traversal
+<code>const_df_pre_iterator df_pre_begin() const</code>
+<code>df_pre_iterator df_pre_end()</code>
+<code>const_df_pre_iterator df_pre_end() const</code>
+
+<code>df_post_iterator df_post_begin()</code> - iteration over nodes of subtree: depth first post order traversal
+<code>const_df_post_iterator df_post_begin() const</code>
+<code>df_post_iterator df_post_end()</code>
+<code>const_df_post_iterator df_post_end() const</code>
