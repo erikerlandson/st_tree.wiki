@@ -63,19 +63,22 @@ h2. tree<Data, CSModel, Alloc>
 <code>bool operator<=(const tree& rhs) const</code>
 <code>bool operator>=(const tree& rhs) const</code>
 
-<code>iterator begin()</code>
+<code>iterator begin()</code> - iteration over nodes of tree (breadth first traversal)
 <code>const_iterator begin() const</code>
 <code>iterator end()</code>
 <code>const_iterator end() const</code>
-<code>bf_iterator bf_begin()</code>
+
+<code>bf_iterator bf_begin()</code> - iteration over nodes of tree: breadth first traversal
 <code>const_bf_iterator bf_begin() const</code>
 <code>bf_iterator bf_end()</code>
 <code>const_bf_iterator bf_end() const</code>
-<code>df_pre_iterator df_pre_begin()</code>
+
+<code>df_pre_iterator df_pre_begin()</code> - iteration over nodes of tree: depth first pre order traversal
 <code>const_df_pre_iterator df_pre_begin() const</code>
 <code>df_pre_iterator df_pre_end()</code>
 <code>const_df_pre_iterator df_pre_end() const</code>
-<code>df_post_iterator df_post_begin()</code>
+
+<code>df_post_iterator df_post_begin()</code> - iteration over nodes of tree: depth first post order traversal
 <code>const_df_post_iterator df_post_begin() const</code>
 <code>df_post_iterator df_post_end()</code>
 <code>const_df_post_iterator df_post_end() const</code>
