@@ -4,8 +4,8 @@ h2. tree<Data, CSModel, Alloc>
 
 <code>CSModel</code> - Specifies the storage model used by each node to store its child nodes.  Default is raw<>. Options are:
 * <code>raw<></code> - nodes store their children using a vector<> storage model
-* <code>ordered<Compare></code> - nodes store children using an ordered multiset<> storage model. Compare defaults to std::less<Data>.
-* <code>keyed<Key, Compare></code> - nodes store children using a keyed map<> storage model.  Compare defaults to std::less<Key>
+* <code>ordered<Compare></code> - nodes store children using an ordered multiset<> storage model. Compare defaults to std::less&lt;Data>.
+* <code>keyed<Key, Compare></code> - nodes store children using a keyed map<> storage model.  Compare defaults to std::less&lt;Key>
 
 <code>Alloc</code> - The allocator type.  Defaults to std::allocator<Data>
 
