@@ -1,11 +1,11 @@
 The st_tree tree container interface consists of the following classes
 
-[[tree<Data, CSModel, Alloc>]]
+[[tree&lt;Data, CSModel, Alloc>]]
 The tree container class
-[[tree<Data, raw<>, Alloc>::node_type]]
+[[tree&lt;Data, raw&lt;>, Alloc>::node_type]]
 Tree node with raw (vector-like) child storage
-[[tree<Data, ordered<Compare>, Alloc>::node_type]]
+[[tree&lt;Data, ordered&lt;Compare>, Alloc>::node_type]]
 Tree node with ordered (multiset-like) child storage 
-[[tree<Data, keyed<Key, Compare>, Alloc>::node_type]]
+[[tree&lt;Data, keyed&lt;Key, Compare>, Alloc>::node_type]]
 Tree node with keyed (map-like) child storage
 
