@@ -1,1 +1,33 @@
-tree typedefs and methods
+h2. tree<Data, CSModel, Alloc>
+
+<code>Data</code> - The data type to be contained in the tree and node containers.  Each node contains an instance of Data.
+
+<code>CSModel</code> - Specifies the storage model used by each node to store its child nodes.  Options are:
+* <code>raw<></code>
+* <code>ordered<Compare></code>
+* <code>keyed<Key, Compare></code>
+
+<code>Alloc</code> - The allocator type.  Defaults to std::allocator<Data>
+
+<code>tree_type</code> - alias for tree's type
+<code>data_type</code> - alias for Data template parameter
+<code>cs_model_type</code> - alias for CSModel storage model specifier
+<code>allocator_type</code> - alias for Alloc allocator type
+
+<code>node_type</code> - data type of nodes contained by the tree
+
+<code>value_type</code> - data type contained by the tree container class.  The value type of a tree is its node_type.
+<code>pointer</code> - pointer to value_type
+<code>reference</code> - reference to value_type
+<code>const_pointer</code> - pointer to constant value_type
+<code>const_reference</code> -  reference to constant value_type
+<code>size_type</code> - represents size (unsigned) values
+<code>difference_type</code> - represents difference (signed) values
+<code>iterator</code> - iterates over nodes of tree (breadth first order)
+<code>const_iterator</code>
+<code>bf_iterator</code> - iterates over nodes of tree, breadth first order
+<code>const_bf_iterator</code>
+<code>df_pre_iterator</code> - iterates over nodes of tree, depth-first preorder
+<code>const_df_pre_iterator</code>
+<code>df_post_iterator</code> - iterates over nodes of tree, depth-first postorder
+<code>const_df_post_iterator</code>
