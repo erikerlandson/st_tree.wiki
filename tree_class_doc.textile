@@ -34,22 +34,47 @@ h2. tree<Data, CSModel, Alloc>
 
 <code>tree()</code> - default tree constructor: an empty tree
 <code>~tree()</code> - destructor: all contained nodes are deallocated
+
 <code>tree(const tree& src)</code> - copy constructor: deep copy of (src).
 <code>tree& operator=(const tree& src)</code> - assignment operator: deep assignment of (src).
+
 <code>bool empty()</code> - returns true if tree has no nodes
 <code>size_type size()</code> - returns number of nodes in the tree
+
 <code>node_type& root()</code> - return the root node.  Throws st_tree::empty_exception if tree is empty.
 <code>const node_type& root() const</code>
+
 <code>void insert(const data_type& data)</code> - insert a root node containing (data)
+<code>void insert(const node_type& src)</code> - insert copy of (src) to root of tree
+<code>void insert(const tree_type& src)</code> - insert copy of root of (src) to root of tree
+
 <code>void erase()</code> - erase the root node (node children are erased recursively)
 <code>void clear()</code> - reset tree to empty: all nodes are deallocated
 <code>void swap(tree_type& src)</code> - swap tree with (src)
+
 <code>void graft(node_type& src)</code> - transfer (src) to root of tree (not copied)
 <code>void graft(tree_type& src)</code> - transfer root of (src) to root of tree (not copied)
-<code>void insert(const node_type& src)</code> - insert copy of (src) to root of tree
-<code>void insert(const tree_type& src)</code> - insert copy of root of (src) to root of tree
-<code></code>
-<code></code>
-<code></code>
-<code></code>
-<code></code>
+
+<code>bool operator==(const tree& rhs) const</code>
+<code>bool operator!=(const tree& rhs) const</code>
+<code>bool operator<(const tree& rhs) const</code>
+<code>bool operator>(const tree& rhs) const</code>
+<code>bool operator<=(const tree& rhs) const</code>
+<code>bool operator>=(const tree& rhs) const</code>
+
+<code>iterator begin()</code>
+<code>const_iterator begin() const</code>
+<code>iterator end()</code>
+<code>const_iterator end() const</code>
+<code>bf_iterator bf_begin()</code>
+<code>const_bf_iterator bf_begin() const</code>
+<code>bf_iterator bf_end()</code>
+<code>const_bf_iterator bf_end() const</code>
+<code>df_pre_iterator df_pre_begin()</code>
+<code>const_df_pre_iterator df_pre_begin() const</code>
+<code>df_pre_iterator df_pre_end()</code>
+<code>const_df_pre_iterator df_pre_end() const</code>
+<code>df_post_iterator df_post_begin()</code>
+<code>const_df_post_iterator df_post_begin() const</code>
+<code>df_post_iterator df_post_end()</code>
+<code>const_df_post_iterator df_post_end() const</code>
