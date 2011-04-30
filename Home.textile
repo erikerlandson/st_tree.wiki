@@ -9,3 +9,4 @@ h2. Topics
 [[st_tree features]]
 [[the design of st_tree]]
 [[st_tree examples]]
+[[st_tree documentation]]
