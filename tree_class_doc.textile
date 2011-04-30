@@ -55,9 +55,10 @@ h2. tree<Data, CSModel, Alloc>
 <code>void graft(node_type& src)</code> - transfer (src) to root of tree (not copied)
 <code>void graft(tree_type& src)</code> - transfer root of (src) to root of tree (not copied)
 
-<code>bool operator==(const tree& rhs) const</code>
+<code>bool operator==(const tree& rhs) const</code> - true if tree is equal to (rhs).  Trees are equal if their root nodes are equal.  Two nodes are equal if their data instances are equal, and if their child nodes are lexicographically equal (as defined by iterating begin() to end()).
 <code>bool operator!=(const tree& rhs) const</code>
-<code>bool operator<(const tree& rhs) const</code>
+
+<code>bool operator<(const tree& rhs) const</code> - true if tree is less than (rhs).  Tree (A) is less than tree (B) if A.root() < B.root().  Node (a) is less than (b) if a.data() < b.data(), otherwise if the children of (a) are lexicographically less than children of (b) (iterating begin() to end()).
 <code>bool operator>(const tree& rhs) const</code>
 <code>bool operator<=(const tree& rhs) const</code>
 <code>bool operator>=(const tree& rhs) const</code>
