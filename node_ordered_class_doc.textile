@@ -7,6 +7,8 @@ This node type automatically maintains each node's children in sorted order, by 
 <code>data_type</code> - alias for the Data template param: the data payload type at each node
 <code>allocator_type</code> - the allocator type used by the node
 
+<code>key_type</code> - data type of ordering key.  (equivalent to data_type for this storage category)
+<code>key_compare</code> - type of ordering class.  Alias for Compare template param.
 <code>value_type</code> - data type contained by the node container class.  The value type of a node is its node_type.
 <code>pointer</code> - pointer to value_type
 <code>reference</code> - reference to value_type
@@ -58,6 +60,8 @@ This node type automatically maintains each node's children in sorted order, by 
 <code>void erase()</code> - erase the node from its parent
 
 <code>void clear()</code> - erase all the node's children: reset to empty.
+
+<code>size_type count(const data_type& data) const</code> - return the number of child nodes whose data member is equal to (data).
 
 <code>iterator find(const data_type& data)</code> - returns iterator pointing to a node whose data member is equal to (data).  If no such node exists, returns end().
 <code>const_iterator find(const data_type& data) const</code> 
