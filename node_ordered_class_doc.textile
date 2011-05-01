@@ -1,6 +1,6 @@
 h2. tree&lt;Data, ordered&lt;Compare>, Alloc>::node_type 
 
-This node type automatically maintains each node's children in sorted order, by data.  This node type models a multiset<> interface.  The ordering relation is given by Compare, which defaults to std::less<Data>.  
+This node type automatically maintains each node's children in sorted order, by data.  This node type models a multiset<> interface.  The ordering relation is given by Compare, which defaults to std::less&lt;Data>.  
 
 <code>tree_type</code> - the type of the tree that contains this node
 <code>node_type</code> - data type of nodes contained by the node.  This is a recursive definition, as a node is a container for child nodes of same type.
