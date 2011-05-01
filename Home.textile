@@ -10,3 +10,4 @@ h2. Topics
 [[the design of st_tree]]
 [[st_tree examples]]
 [[st_tree documentation]]
+[[st_tree installation and building]]
