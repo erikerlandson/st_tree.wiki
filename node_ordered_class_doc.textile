@@ -55,6 +55,7 @@ This node type automatically maintains each node's children in sorted order, by 
 <code>iterator insert(const node_type& src)</code> - insert a deep-copy of (src) to the node's children. returns iterator that points to new child.
 <code>iterator insert(const tree_type& src)</code> - insert a deep-copy of (src).root() to the node's children. returns iterator that points to new child.
 
+<code>size_type erase(const data_type& data)</code> - erase all children with data equal to (data).  Returns number of children erased.
 <code>void erase(const iterator& j)</code> - erase the child node at (j)
 <code>void erase(const iterator& F, const iterator& L)</code> - erase node's children on the iterator interval [F, L)
 <code>void erase()</code> - erase the node from its parent
