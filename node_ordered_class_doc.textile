@@ -29,8 +29,7 @@ h2. tree&lt;Data, ordered&lt;Compare>, Alloc>::node_type
 <code>node_raw(const node_raw& src)</code> - copy constructor: typically used internally
 <code>node_raw& operator=(const node_raw& rhs)</code> - deep assignment: data() and children of (rhs) are copied to the node.  Node maintains its position in its parent's child container.  Throws cycle_exception if assignment would create a cycle in the tree (if (rhs) is ancestor of the node).
 
-<code>data_type& data()</code> - return reference to data payload of the node
-<code>const data_type& data() const</code>
+<code>const data_type& data() const</code> - return reference to data payload of the node.  Only 'const' version is available for ordered storage model, since data() is the ordering key and is immutable.
 
 <code>size_type ply() const</code> - return the node's ply in the tree.  The ply of root node is 0.  The ply of the root's children is 1, etc.
 <code>size_type depth() const</code> - the depth of the node's subtree
@@ -48,23 +47,9 @@ h2. tree&lt;Data, ordered&lt;Compare>, Alloc>::node_type
 <code>size_type size() const</code> - returns the number of the node's children
 <code>bool empty() const</code> - true if the node has no children
 
-<code>node_type& operator[](size_type n)</code> - return the (n)th child of the node
-<code>const node_type& operator[](size_type n) const</code>
-
-<code>void push_back(const data_type& data)</code> - append a new child node with data payload (data).
-<code>void push_back(const node_type& src)</code> - append a deep-copy of (src) to the node's children.
-<code>void push_back(const tree_type& src)</code> - append a deep-copy of (src).root() to the node's children.
-
 <code>iterator insert(const data_type& data)</code> - append a new child node with data payload (data). returns iterator that points to new child.
 <code>iterator insert(const node_type& src)</code> - append a deep-copy of (src) to the node's children. returns iterator that points to new child.
 <code>iterator insert(const tree_type& src)</code> - append a deep-copy of (src).root() to the node's children. returns iterator that points to new child.
-
-<code>void pop_back()</code> - pop the last child node off the end
-
-<code>node_type& front()</code> - returns reference to first child
-<code>const node_type& front() const</code>
-<code>node_type& back()</code> - returns reference to last child
-<code>const node_type& back() const</code>
 
 <code>void erase(const iterator& j)</code> - erase the child node at (j)
 <code>void erase(const iterator& F, const iterator& L)</code> - erase node's children on the iterator interval [F, L)
@@ -85,7 +70,7 @@ h2. tree&lt;Data, ordered&lt;Compare>, Alloc>::node_type
 <code>bool operator<=(const node_type& rhs) const</code>
 <code>bool operator>=(const node_type& rhs) const</code>
 
-<code>iterator begin()</code> - iteration over child nodes (random access)
+<code>iterator begin()</code> - iteration over child nodes
 <code>const_iterator begin() const</code>
 <code>iterator end()</code>
 <code>const_iterator end() const</code>
