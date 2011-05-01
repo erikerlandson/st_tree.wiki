@@ -1,6 +1,9 @@
 h2. tree&lt;Data, raw&lt;>, Alloc>::node_type 
 
+<code>tree_type</code> - the type of the tree that contains this node
 <code>node_type</code> - data type of nodes contained by the node.  This is a recursive definition, as a node is a container for child nodes of same type.
+<code>data_type</code> - alias for the Data template param: the data payload type at each node
+<code>allocator_type</code> - the allocator type used by the node
 
 <code>value_type</code> - data type contained by the node container class.  The value type of a node is its node_type.
 <code>pointer</code> - pointer to value_type
@@ -20,18 +23,59 @@ h2. tree&lt;Data, raw&lt;>, Alloc>::node_type
 <code>df_post_iterator</code> - iterates over subtree, depth-first postorder traversal
 <code>const_df_post_iterator</code>
 
-<code>tree_type& tree()</code> - return reference to the tree that the node is a member of.
-<code>const tree_type& tree() const</code>
+<code>node_type()</code> - default constructor: typically only used internally
+<code>~node_type()</code> - destructor
+
+<code>node_raw(const node_raw& src)</code> - copy constructor: typically used internally
+<code>node_raw& operator=(const node_raw& rhs)</code> - deep assignment: data() and children of (rhs) are copied to the node.  Node maintains its position in its parent's child container.  Throws cycle_exception if assignment would create a cycle in the tree (if (rhs) is ancestor of the node).
+
+<code>data_type& data()</code> - return reference to data payload of the node
+<code>const data_type& data() const</code>
 
 <code>size_type ply() const</code> - return the node's ply in the tree.  The ply of root node is 0.  The ply of the root's children is 1, etc.
-
 <code>size_type depth() const</code> - the depth of the node's subtree
 <code>size_type subtree_size()</code> - the number of nodes in the node's subtree
 <code>bool is_root() const</code> - true if the node has no parent
+
 <code>node_type& parent()</code> - return reference to node's parent (throw parent_exception if no parent)
 <code>const node_type& parent() const</code>
-<code></code>
-<code></code>
+
+<code>tree_type& tree()</code> - return reference to the tree that the node is a member of.
+<code>const tree_type& tree() const</code>
+
+<code>bool is_ancestor(const node_type& n) const</code> - true if the node is an ancestor of (n)
+
+<code>size_type size() const</code> - returns the number of the node's children
+<code>bool empty() const</code> - true if the node has no children
+
+<code>node_type& operator[](size_type n)</code> - return the (n)th child of the node
+<code>const node_type& operator[](size_type n) const</code>
+
+<code>void push_back(const data_type& data)</code> - append a new child node with data payload (data).
+<code>void push_back(const node_type& src)</code> - append a deep-copy of (src) to the node's children.
+<code>void push_back(const tree_type& src)</code> - append a deep-copy of (src).root() to the node's children.
+
+<code>iterator insert(const data_type& data)</code> - append a new child node with data payload (data). returns iterator that points to new child.
+<code>iterator insert(const node_type& src)</code> - append a deep-copy of (src) to the node's children. returns iterator that points to new child.
+<code>iterator insert(const tree_type& src)</code> - append a deep-copy of (src).root() to the node's children. returns iterator that points to new child.
+
+<code>void pop_back()</code> - pop the last child node off the end
+
+<code>node_type& front()</code> - returns reference to first child
+<code>const node_type& front() const</code>
+<code>node_type& back()</code> - returns reference to last child
+<code>const node_type& back() const</code>
+
+<code>void erase(const iterator& j)</code> - erase the child node at (j)
+<code>void erase(const iterator& F, const iterator& L)</code> - erase node's children on the iterator interval [F, L)
+<code>void erase()</code> - erase the node from its parent
+
+<code>void clear()</code> - erase all the node's children: reset to empty.
+
+<code>void swap(node_type& b)</code> - swap data and children with node (b).  throws cycle_exception if swap would create a cycle in tree (e.g. if node is ancestor of (b))
+
+<code>void graft(node_type& src)</code> - removes (src) from its current location and appends to the nodes children.  Throws cycle_exception if operation would create cycle in the tree.
+<code>void graft(tree_type& src)</code> - graft (src).root()
 
 <code>bool operator==(const node_type& rhs) const</code> - true if node is equal to (rhs).  Two nodes are equal if their data instances are equal, and if their child nodes are lexicographically equal (as defined by iterating begin() to end()).
 <code>bool operator!=(const node_type& rhs) const</code>
