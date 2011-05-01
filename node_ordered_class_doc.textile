@@ -1,5 +1,7 @@
 h2. tree&lt;Data, ordered&lt;Compare>, Alloc>::node_type 
 
+This node type automatically maintains each node's children in sorted order, by data.  This node type models a multiset<> interface.  The ordering relation is given by Compare, which defaults to std::less<Data>.  
+
 <code>tree_type</code> - the type of the tree that contains this node
 <code>node_type</code> - data type of nodes contained by the node.  This is a recursive definition, as a node is a container for child nodes of same type.
 <code>data_type</code> - alias for the Data template param: the data payload type at each node
@@ -56,6 +58,16 @@ h2. tree&lt;Data, ordered&lt;Compare>, Alloc>::node_type
 <code>void erase()</code> - erase the node from its parent
 
 <code>void clear()</code> - erase all the node's children: reset to empty.
+
+<code>iterator find(const data_type& data)</code> - returns iterator pointing to a node whose data member is equal to (data).  If no such node exists, returns end().
+<code>const_iterator find(const data_type& data) const</code> 
+
+<code>iterator lower_bound(const data_type& data)</code>  - return iterator pointing to first child whose data member is not less than (data).
+<code>const_iterator lower_bound(const data_type& data) const</code> 
+<code>iterator upper_bound(const data_type& data)</code> - return iterator pointing to first child whose data member is greater than (data).
+<code>const_iterator upper_bound(const data_type& data) const</code> 
+<code>pair<iterator, iterator> equal_range(const data_type& data)</code> - return iterator range of children whose data member is (data).
+<code>pair<const_iterator, const_iterator> equal_range(const data_type& data) const</code> 
 
 <code>void swap(node_type& b)</code> - swap data and children with node (b).  throws cycle_exception if swap would create a cycle in tree (e.g. if node is ancestor of (b))
 
