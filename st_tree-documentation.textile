@@ -1,6 +1,13 @@
+h2. Documentation of st_tree container classes
+
 The st_tree tree container interface consists of the following classes
 
 tree&lt;Data, CSModel, Alloc> - "The tree container class":http://github.com/erikerlandson/st_tree/wiki/tree_class_doc 
 tree&lt;Data, raw&lt;>, Alloc>::node_type - "Tree node with raw (vector-like) child storage":https://github.com/erikerlandson/st_tree/wiki/node_raw_class_doc
 tree&lt;Data, ordered&lt;Compare>, Alloc>::node_type - "Tree node with ordered (multiset-like) child storage":https://github.com/erikerlandson/st_tree/wiki/node_ordered_class_doc
 tree&lt;Data, keyed&lt;Key, Compare>, Alloc>::node_type - "Tree node with keyed (map-like) child storage":https://github.com/erikerlandson/st_tree/wiki/node_keyed_class_doc/
+
+h2. Download, installation and building
+
+The st_tree library is entirely templatized, and so installation is simply a matter of including the header files in your include path.  You can read more about download, installation and build here:
+[[st_tree installation and building]]
