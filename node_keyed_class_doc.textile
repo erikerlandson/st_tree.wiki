@@ -60,6 +60,7 @@ This node type maintains each node's children keyed by Key.  This node type mode
 <code>pair<iterator, bool> insert(const key_type& key, const node_type& src)</code> - insert a deep-copy of (src) to the node's children.
 <code>pair<iterator, bool> insert(const key_type& key, const tree_type& src)</code> - insert a deep-copy of (src).root() to the node's children.
 
+<code>size_type erase(const key_type& key)</code> - erase all children with key equal to (key).  Returns number of children erased.
 <code>void erase(const iterator& j)</code> - erase the child node at (j)
 <code>void erase(const iterator& F, const iterator& L)</code> - erase node's children on the iterator interval [F, L)
 <code>void erase()</code> - erase the node from its parent
