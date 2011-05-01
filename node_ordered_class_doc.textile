@@ -75,7 +75,7 @@ This node type automatically maintains each node's children in sorted order, by 
 
 <code>void swap(node_type& b)</code> - swap data and children with node (b).  throws cycle_exception if swap would create a cycle in tree (e.g. if node is ancestor of (b))
 
-<code>void graft(node_type& src)</code> - removes (src) from its current location and appends to the nodes children.  Throws cycle_exception if operation would create cycle in the tree.
+<code>void graft(node_type& src)</code> - removes (src) from its current location and inserts to the nodes children.  Throws cycle_exception if operation would create cycle in the tree.
 <code>void graft(tree_type& src)</code> - graft (src).root()
 
 <code>bool operator==(const node_type& rhs) const</code> - true if node is equal to (rhs).  Two nodes are equal if their data instances are equal, and if their child nodes are lexicographically equal (as defined by iterating begin() to end()).
