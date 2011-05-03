@@ -12,3 +12,6 @@ Demonstrate: random access node iterators with raw storage model, using std::sor
 
 "x05_node_methods.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x05_node_methods.cpp#L1
 Demonstrate: Some basic node methods:  ply(), depth(), is_root(), parent(), subtree_size()
+
+"x06_graft.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x06_graft.cpp#L1
+Demonstrate: Node assignment, node insert() and node graft()
