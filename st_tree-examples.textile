@@ -15,3 +15,6 @@ Demonstrate: Some basic node methods:  ply(), depth(), is_root(), parent(), subt
 
 "x06_graft.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x06_graft.cpp#L1
 Demonstrate: Node assignment, node insert() and node graft()
+
+"x07_iterators.cpp":https://github.com/erikerlandson/st_tree/blob/master/examples/x07_iterators.cpp#L1
+Demonstrate: Tree traversal iterators, node child iterator, node subtree traversal iterators.  Traversals for breadth-first, depth-first preorder and depth-first postorder are shown.
