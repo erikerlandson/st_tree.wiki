@@ -7,6 +7,8 @@ The second is to download a tarball or zip-file:
 "tarball":https://github.com/erikerlandson/st_tree/tarball/master
 "zipfile":https://github.com/erikerlandson/st_tree/zipball/master
 
+More download options, including specific versions, are available "here":https://github.com/erikerlandson/st_tree/archives/master
+
 h2. Installing
 
 The st_tree tree container and its components are all template classes, and so installing st_tree is easy: you can move the files .../st_tree/include/st_tree*.h to an include file already in your build path, or add the directory .../st_tree/include to your build path.
