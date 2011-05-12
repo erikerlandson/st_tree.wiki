@@ -1,3 +1,5 @@
+"st_tree Home":https://github.com/erikerlandson/st_tree/wiki
+
 h2. Documentation of st_tree container classes
 
 The st_tree tree container interface consists of the following classes
