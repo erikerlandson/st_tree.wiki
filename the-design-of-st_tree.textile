@@ -1,3 +1,5 @@
+"st_tree Home":https://github.com/erikerlandson/st_tree/wiki
+
 *Design Goals*
 The st_tree container class was designed with several goals in mind:
 * Provide an easy-to-use and reasonably feature-rich template class for creating and using data in tree form
