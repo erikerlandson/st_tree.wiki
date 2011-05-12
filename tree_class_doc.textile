@@ -1,3 +1,5 @@
+"st_tree Documentation":https://github.com/erikerlandson/st_tree/wiki/st_tree-documentation
+
 h2. tree<Data, CSModel, Alloc>
 
 <code>Data</code> - The data type to be contained in the tree and node containers.  Each node contains an instance of Data.
