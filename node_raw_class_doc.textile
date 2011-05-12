@@ -1,3 +1,5 @@
+"st_tree Documentation":https://github.com/erikerlandson/st_tree/wiki/st_tree-documentation
+
 h2. tree&lt;Data, raw&lt;>, Alloc>::node_type 
 
 <code>tree_type</code> - the type of the tree that contains this node
