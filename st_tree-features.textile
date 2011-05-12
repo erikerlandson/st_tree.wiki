@@ -1,3 +1,5 @@
+"st_tree Home":https://github.com/erikerlandson/st_tree/wiki
+
 The st_tree template container class provides the following features
 * Fully featured standard STL container interface, including standard container methods, iterators, typedefs and allocators
 * Common tree-related methods, including ply(), depth(), subtree_size(), is_root() and parent()
