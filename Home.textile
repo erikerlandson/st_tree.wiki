@@ -1,4 +1,4 @@
-h2. Welcome to the st_tree wiki!
+h2. Welcome to st_tree!
 
 The st_tree library implements a C++ template tree container class for storing data in arbitrary tree structures.  st_tree is short for "standard template tree," and supports STL-compatible interfaces including iterators, allocators and standard STL container methods.
 
