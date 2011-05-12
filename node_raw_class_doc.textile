@@ -1,4 +1,4 @@
-"st_tree Documentation":https://github.com/erikerlandson/st_tree/wiki/st_tree-documentation
+"st_tree Home":https://github.com/erikerlandson/st_tree/wiki / "st_tree Documentation":https://github.com/erikerlandson/st_tree/wiki/st_tree-documentation
 
 h2. tree&lt;Data, raw&lt;>, Alloc>::node_type 
 
