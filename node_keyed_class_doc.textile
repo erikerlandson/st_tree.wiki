@@ -1,3 +1,5 @@
+"st_tree Documentation":https://github.com/erikerlandson/st_tree/wiki/st_tree-documentation
+
 h2. tree&lt;Data, keyed&lt;Key, Compare>, Alloc>::node_type 
 
 This node type maintains each node's children keyed by Key.  This node type models a map<> interface.  The key ordering relation is given by Compare, which defaults to std::less&lt;Key>.  
