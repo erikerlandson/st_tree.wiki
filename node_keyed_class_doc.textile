@@ -20,7 +20,7 @@ This node type maintains each node's children keyed by Key.  This node type mode
 <code>size_type</code> - represents size (unsigned) values
 <code>difference_type</code> - represents difference (signed) values
 
-<code>iterator</code> - iterates over child nodes (random access)
+<code>iterator</code> - iterates over child nodes (forward iterator)
 <code>const_iterator</code>
 
 <code>bf_iterator</code> - iterates over subtree starting at this node as root, breadth first traversal
