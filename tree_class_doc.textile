@@ -54,8 +54,10 @@ h2. tree<Data, CSModel, Alloc>
 <code>void clear()</code> - reset tree to empty: all nodes are deallocated
 <code>void swap(tree_type& src)</code> - swap tree with (src)
 
-<code>void graft(node_type& src)</code> - transfer (src) to root of tree (not copied)
+<code>void graft(node_type& src)</code> - transfer (src) to root of tree (not copied).
+Replaces contents of tree with <code>src</code>. Note <code>src</code> is removed from its original location.
 <code>void graft(tree_type& src)</code> - transfer root of (src) to root of tree (not copied)
+Replaces contents of tree with <code>src</code>. Note <code>src</code> is empty after this operation.
 
 <code>bool operator==(const tree& rhs) const</code> - true if tree is equal to (rhs).  Trees are equal if their root nodes are equal.  Two nodes are equal if their data instances are equal, and if their child nodes are lexicographically equal (as defined by iterating begin() to end()).
 <code>bool operator!=(const tree& rhs) const</code>
